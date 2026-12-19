@@ -73,6 +73,7 @@
   onScroll();
   toTop.addEventListener('click', function () {
     window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    if (top) top.focus({ preventScroll: true }); // keep keyboard focus on the page
   });
 
   /* ---------- Reveal on scroll ---------- */

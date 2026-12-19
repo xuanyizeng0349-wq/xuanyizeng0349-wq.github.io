@@ -8,6 +8,9 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Xuanyi Zeng">
   <meta property="og:description" content="M.S. student in Computational Science and Engineering at Georgia Tech. Machine learning, optimization and LLM agents.">
+  <meta property="og:url" content="https://xuanyizeng0349-wq.github.io/">
+  <meta property="og:image" content="https://xuanyizeng0349-wq.github.io/photo.jpg">
+  <link rel="canonical" href="https://xuanyizeng0349-wq.github.io/">
   <meta name="theme-color" content="#3a134a">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236f2c86'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EXZ%3C/text%3E%3C/svg%3E">
   <script>
@@ -53,7 +56,7 @@
 <main id="main">
 
   <!-- Hero -->
-  <section class="hero" id="top">
+  <section class="hero" id="top" tabindex="-1">
     <div class="hero-inner">
       <div class="hero-text">
         <p class="eyebrow">M.S. Computational Science and Engineering · Georgia&nbsp;Tech</p>
@@ -79,7 +82,7 @@
       <h2 class="reveal">About</h2>
       <div class="about-grid">
         <div class="about-text">
-          <p class="reveal">I come from operations research and industrial engineering, where I worked on stochastic programming, simulation and game models. Now I also build LLM agents, and I care about AI systems that stay reliable when they act: the agent I built at TurboBe can't publish anything without two human approvals, and my paper-trading system tests LLM signals only on data after the model's knowledge cutoff.</p>
+          <p class="reveal">I come from operations research and industrial engineering, where I worked on stochastic programming, simulation and game models. Now I also build LLM agents, and I care about AI systems that stay reliable when they act: the agent I built at TurboBe can't publish anything without two human approvals, and my paper-trading system judges LLM signals only on data after the model's knowledge cutoff.</p>
         </div>
         <div class="about-edu">
           <h3 class="reveal">Education</h3>
@@ -113,7 +116,7 @@
         <li class="reveal">
           <span class="when">Jan – May 2026</span>
           <h4><span class="nw">Data Science Intern</span>&nbsp;· DentaQuest</h4>
-          <p>I developed a linear program that shows where children on Medicaid in Iowa and Arizona can't get dental care. It combines Medicaid claims, census, dentist-directory and drive-time data, and is solved across 100 Monte Carlo draws of dentist capacity. Iowa lacks capacity (11–33% of visits unmet), while rural Arizona lacks access (42–47% unmet). I compared mobile and school-based clinics in a cost-benefit analysis and presented the recommendations to DentaQuest in May 2026.</p>
+          <p>I developed a linear program that shows where children on Medicaid in Iowa and Arizona can't get dental care. It combines Medicaid claims, census, <span class="nw">dentist-directory</span> and <span class="nw">drive-time</span> data, and is solved across 100 Monte Carlo draws of dentist capacity. Iowa lacks capacity (11–33% of visits unmet), while rural Arizona lacks access (42–47% unmet). I compared mobile and <span class="nw">school-based</span> clinics in a <span class="nw">cost-benefit</span> analysis and presented the recommendations to DentaQuest in May 2026.</p>
           <ul class="tags"><li>Linear programming</li><li>Monte Carlo</li><li>Health access</li></ul>
         </li>
       </ol>
@@ -122,13 +125,13 @@
         <li class="reveal">
           <span class="when">Jan – Mar 2024</span>
           <h4><span class="nw">Digital Consulting Intern</span>&nbsp;· <span class="nw">Guotai Junan Securities</span></h4>
-          <p>In the fixed income department, I supported the bond trading desk with price inquiries, marking to market and daily trading reports, worked on credit research and bond valuation, and wrote weekly market reports covering rate bonds, credit bonds, interbank certificates of deposit and convertible bonds. I built a Black-Scholes option valuation calculator that unified valuation parameters across the trading desks and became a shared tool in the department, and set up a stock prediction framework with factor analysis and PCA.</p>
+          <p>In the fixed income department, I built a <span class="nw">Black-Scholes</span> option valuation calculator that unified valuation parameters across the trading desks and became a shared tool in the department, and set up a stock prediction framework with factor analysis and PCA. I also supported the bond trading desk with price inquiries, marking to market and daily trading reports, worked on credit research and bond valuation, and wrote weekly market reports covering rate bonds, credit bonds, interbank certificates of deposit and convertible bonds.</p>
           <ul class="tags"><li>Fixed income</li><li>Option pricing</li><li>Factor analysis</li></ul>
         </li>
         <li class="reveal">
           <span class="when">Jun – Aug 2023</span>
           <h4><span class="nw">Management Consulting Intern</span>&nbsp;· PwC</h4>
-          <p>I worked on financial due diligence, comparable-company analysis and industry research reports for financial-services clients, and wrote Python scripts that extract the data automatically instead of looking it up by hand.</p>
+          <p>I worked on financial due diligence, <span class="nw">comparable-company</span> analysis and industry research reports for <span class="nw">financial-services</span> clients, and used Python to extract the data automatically, replacing manual table lookups.</p>
           <ul class="tags"><li>Due diligence</li><li>Comparable-company analysis</li><li>Python</li></ul>
         </li>
       </ol>
@@ -143,9 +146,9 @@
 
         <article class="card reveal">
           <p class="kind">Project<span class="when-inline">Nov 2026 – present</span></p>
-          <h3>US Equity Paper-Trading System</h3>
+          <h3>US Equity <span class="nw">Paper-Trading</span> System</h3>
           <p class="meta">Independent project</p>
-          <p>I built a paper-trading system designed to avoid backtest bias: a point-in-time universe of 4,193 stocks that includes delisted ones, realistic costs, and LLM signals tested only on data after the model's knowledge cutoff. In the years the LLM had already seen, its picks “earned” 169.5% against 48% for the S&amp;P 500; after the cutoff, the edge disappeared (rank information coefficient −0.09). Parameters are chosen with the deflated Sharpe ratio and the probability of backtest overfitting, and a new version replaces the current one only if it beats it in sample, on a 63-day validation window and over the next 15 trading days.</p>
+          <p>I built a paper-trading system designed to avoid backtest bias: a <span class="nw">point-in-time</span> universe of 4,193 stocks that includes delisted ones, realistic costs, and LLM signals judged only on data after the model's knowledge cutoff. A comparison test shows why: in the years the LLM had already seen, its picks “earned” 169.5% against 48% for the S&amp;P 500; after the cutoff, they had no predictive edge (rank information coefficient −0.09). Parameters are screened with the deflated Sharpe ratio and the probability of backtest overfitting, and a new version replaces the current one only if it beats it in sample, on a <span class="nw">63-day</span> validation window and over the next 15 trading days.</p>
           <ul class="tags"><li>Backtesting</li><li>Overfitting control</li><li>LLMs</li></ul>
         </article>
 
@@ -153,7 +156,7 @@
           <p class="kind">Research<span class="when-inline">Jan – Jun 2024</span></p>
           <h3>Public Health Emergency&nbsp;Policy as an Evolutionary Game</h3>
           <p class="meta">Advisor: Prof.&nbsp;Huagui&nbsp;Zhu, <span class="nw">Nanjing University</span><br>Funded by the National Natural Science Foundation of China</p>
-          <p>I developed a two-population evolutionary game between residents, who cooperate or not, and government agencies, which regulate strictly or loosely. I found the evolutionarily stable strategies from the replicator dynamics and the Jacobian, then simulated the system in Vensim with sensitivity analysis on incentives, penalties and starting conditions.</p>
+          <p>I developed a <span class="nw">two-population</span> evolutionary game between residents, who cooperate or not, and government agencies, which regulate strictly or loosely. I found the evolutionarily stable strategies from the replicator dynamics and the Jacobian, then simulated the system in Vensim with sensitivity analysis on incentives, penalties and starting conditions.</p>
           <ul class="tags"><li>Evolutionary game theory</li><li>Stability analysis</li><li>System dynamics</li></ul>
         </article>
 
@@ -161,7 +164,7 @@
           <p class="kind">Research<span class="when-inline">Jun – Aug 2023</span></p>
           <h3>Emergency and Healthcare Facility&nbsp;Location under Uncertainty</h3>
           <p class="meta">Advisor: Prof.&nbsp;Wei&nbsp;Xu, <span class="nw">Nanjing University</span></p>
-          <p>I formulated a two-stage stochastic program that opens emergency and healthcare sites first, then allocates uncertain demand with a linear program in each scenario. Demand points came from clustering population GPS data. I solved it with Benders decomposition and compared its speed with the L-shaped method, the version of Benders for two-stage stochastic programs that solves each scenario's subproblem separately. Across the model's scenarios, the plan lowered estimated disaster-response cost by about $300 million.</p>
+          <p>I formulated a <span class="nw">two-stage</span> stochastic program that opens emergency and healthcare sites first, then allocates uncertain demand with a linear program in each scenario. Demand points came from clustering population GPS data. I solved it with Benders decomposition and compared its speed with the <span class="nw">L-shaped</span> method, the version of Benders for <span class="nw">two-stage</span> stochastic programs that solves each scenario's subproblem separately. Across the model's scenarios, the plan lowered estimated disaster-response cost by about $300 million.</p>
           <ul class="tags"><li>Stochastic programming</li><li>Benders decomposition</li></ul>
         </article>
 
@@ -169,7 +172,7 @@
           <p class="kind">Research<span class="when-inline">2022 – 2023</span></p>
           <h3>EV Charging Demand on Coupled Transportation and Power Networks</h3>
           <p class="meta">Advisor: Prof.&nbsp;Wei&nbsp;Xu, <span class="nw">Nanjing University</span><br>National Undergraduate Innovation Program</p>
-          <p>I modeled how drivers choose a charging station with regret theory, instead of assuming they go to the nearest one, and simulated charging demand with Monte Carlo. In simulation, the plan built on this model had 10% lower peak load and 20% higher station utilization than the plan built on the nearest-station assumption.</p>
+          <p>I modeled how drivers choose a charging station with regret theory, instead of assuming they go to the nearest one, and simulated charging demand with Monte Carlo. In simulation, the plan built on this model had 10% lower peak load and 20% higher station utilization than the plan built on the <span class="nw">nearest-station</span> assumption.</p>
           <ul class="tags"><li>Choice modeling</li><li>Monte Carlo</li></ul>
         </article>
 

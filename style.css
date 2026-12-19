@@ -138,6 +138,7 @@ h3 { text-wrap: balance; }
     radial-gradient(900px 560px at 85% 10%, rgba(214, 170, 236, .22), transparent 62%),
     linear-gradient(140deg, var(--hero-1) 0%, var(--hero-2) 100%);
 }
+.hero:focus { outline: none; }
 .hero-inner {
   position: relative;
   max-width: 1060px; margin: 0 auto; padding: 120px 24px 96px; width: 100%;
