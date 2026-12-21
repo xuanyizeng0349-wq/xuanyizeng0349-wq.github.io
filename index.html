@@ -3,227 +3,146 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Xuanyi Zeng · Data, optimization and AI</title>
-  <meta name="description" content="Xuanyi Zeng, M.S. student in Computational Science and Engineering at Georgia Tech. Machine learning, optimization and LLM agents.">
+  <title>Xuanyi Zeng</title>
+  <meta name="description" content="Xuanyi Zeng, M.S. student in Computational Science and Engineering at Georgia Tech, interested in reliable LLM agents and optimization under uncertainty.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Xuanyi Zeng">
-  <meta property="og:description" content="M.S. student in Computational Science and Engineering at Georgia Tech. Machine learning, optimization and LLM agents.">
+  <meta property="og:description" content="M.S. student in Computational Science and Engineering at Georgia Tech, interested in reliable LLM agents and in machine learning and optimization for decision-making under uncertainty.">
   <meta property="og:url" content="https://xuanyizeng0349-wq.github.io/">
   <meta property="og:image" content="https://xuanyizeng0349-wq.github.io/photo.jpg">
+  <meta property="og:image:alt" content="Portrait of Xuanyi Zeng">
+  <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://xuanyizeng0349-wq.github.io/">
-  <meta name="theme-color" content="#3a134a">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236f2c86'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EXZ%3C/text%3E%3C/svg%3E">
-  <script>
-    // Set the theme before the page paints, so there is no flash.
-    (function () {
-      var root = document.documentElement;
-      var t = null;
-      try { t = localStorage.getItem('theme'); } catch (e) {}
-      if (t !== 'dark' && t !== 'light') t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      root.setAttribute('data-theme', t);
-      // Hide scroll-reveal items from the first paint; if main.js never runs, show them again.
-      root.classList.add('js');
-      window.addEventListener('load', function () { if (!window.siteReady) root.classList.remove('js'); });
-    })();
-  </script>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3f73'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' fill='white' text-anchor='middle'%3EXZ%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<main class="page">
 
-<header class="topbar" id="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="#top">Xuanyi Zeng</a>
-    <nav class="nav" id="nav" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#research">Research</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="topbar-actions">
-      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme" title="Switch theme">
-        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
-        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
-      </button>
-      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
+  <header class="intro" id="top">
+    <div class="intro-text">
+      <h1>Xuanyi Zeng <span class="cn" lang="zh-CN">曾玄裔</span></h1>
+      <p class="role">M.S. Student in <span class="nw">Computational Science and Engineering</span><br>Georgia Institute of Technology</p>
+      <p class="links" id="contact">
+        <a href="mailto:xzeng304@gatech.edu">xzeng304@gatech.edu</a>
+        <span class="sep" aria-hidden="true">·</span>
+        Atlanta, GA
+      </p>
     </div>
-  </div>
-</header>
+    <img class="portrait" src="photo.jpg" alt="Portrait of Xuanyi Zeng" width="480" height="600">
+  </header>
 
-<main id="main">
-
-  <!-- Hero -->
-  <section class="hero" id="top" tabindex="-1">
-    <div class="hero-inner">
-      <div class="hero-text">
-        <p class="eyebrow">M.S. Computational Science and Engineering · Georgia&nbsp;Tech</p>
-        <h1>Xuanyi Zeng <span class="cn" lang="zh-CN">曾玄裔</span></h1>
-        <p class="tagline">I build data and AI systems that support decisions, from <strong>optimization under uncertainty</strong> to <strong>LLM agents</strong>.</p>
-        <div class="cta">
-          <button class="btn primary" type="button" data-copy="xzeng304@gatech.edu">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-            Copy email
-          </button>
-          <a class="btn" href="#experience">See my work</a>
-        </div>
-      </div>
-      <div class="avatar">
-        <img src="photo.jpg" alt="" width="480" height="600">
-      </div>
-    </div>
+  <section class="about" id="about" aria-label="About">
+    <p>I am a master's student in Computational Science and Engineering at Georgia Tech. I received my B.Eng. in Industrial Engineering from Nanjing University in 2025, where I worked on operations research with stochastic programming, simulation and <span class="nw">game-theoretic</span> models. I am interested in reliable LLM agents, and in machine learning and optimization for <span class="nw">decision-making</span> under uncertainty.</p>
+    <p>I am always happy to talk about research, LLM agents, or roles in AI and data science. Feel free to <a href="mailto:xzeng304@gatech.edu">email me</a>.</p>
   </section>
 
-  <!-- About + education -->
-  <section class="section" id="about">
-    <div class="wrap">
-      <h2 class="reveal">About</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p class="reveal">I come from operations research and industrial engineering, where I worked on stochastic programming, simulation and game models. Now I also build LLM agents, and I care about AI systems that stay reliable when they act: the agent I built at TurboBe can't publish anything without two human approvals, and my paper-trading system judges LLM signals only on data after the model's knowledge cutoff.</p>
-        </div>
-        <div class="about-edu">
-          <h3 class="reveal">Education</h3>
-          <ul class="edu">
-            <li class="reveal"><span class="years">2025 – 2027</span><strong>Georgia Institute of Technology</strong><span>M.S. in Computational Science and Engineering</span></li>
-            <li class="reveal"><span class="years">2021 – 2025</span><strong>Nanjing University</strong><span>B.Eng. in Industrial Engineering</span></li>
-          </ul>
-        </div>
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="edu">
+      <li><div><strong>Georgia Institute of Technology</strong><br>
+        <span>M.S. in Computational Science and Engineering</span></div>
+        <span class="date">2025 – 2027</span></li>
+      <li><div><strong>Nanjing University</strong><br>
+        <span>B.Eng. in Industrial Engineering</span></div>
+        <span class="date">2021 – 2025</span></li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <h3 class="group">Data science and AI</h3>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h4><span class="org">ATPCO</span> <span class="dash">—</span> <span class="what">Data Science Intern</span></h4>
+        <span class="date">Aug 2026 – present</span>
       </div>
-    </div>
-  </section>
+      <p>I built Python pipelines that clean about 3.45&nbsp;million daily airline fare records into about 1.09&nbsp;million valid offers, and analyzed how airlines price fare brands across roughly 50 markets. I presented the findings to ATPCO with my teammates in October&nbsp;2026.</p>
+    </article>
 
-  <!-- Experience -->
-  <section class="section alt" id="experience">
-    <div class="wrap">
-      <h2 class="reveal">Experience</h2>
-      <h3 class="subhead reveal">Data science and AI</h3>
-      <ol class="timeline">
-        <li class="reveal">
-          <span class="when">Aug 2026 – present</span>
-          <h4><span class="nw">Data Science Intern</span>&nbsp;· ATPCO</h4>
-          <p>I built Python pipelines that clean about 3.45 million daily airline fare records into about 1.09 million valid offers, and analyzed how airlines price fare brands across roughly 50 markets. I presented the findings to ATPCO with my teammates in October 2026.</p>
-          <ul class="tags"><li>Python</li><li>Data pipelines</li><li>Pricing analysis</li></ul>
-        </li>
-        <li class="reveal">
-          <span class="when">Jul 2026 – present</span>
-          <h4><span class="nw">AI Engineering Intern</span>&nbsp;· TurboBe</h4>
-          <p>I built an LLM agent that drafts and publishes posts and profile content on 10 platforms, including a daily LinkedIn update. A state machine controls each step, and nothing goes live without two human approvals: one for the draft, one before publishing. The agent checks topic history to avoid repeats, scores and revises each draft up to three times, and collects engagement data for a weekly performance review.</p>
-          <ul class="tags"><li>LLM agents</li><li>State machines</li><li>Human-in-the-loop</li></ul>
-        </li>
-        <li class="reveal">
-          <span class="when">Jan – May 2026</span>
-          <h4><span class="nw">Data Science Intern</span>&nbsp;· DentaQuest</h4>
-          <p>I developed a linear program that shows where children on Medicaid in Iowa and Arizona can't get dental care. It combines Medicaid claims, census, <span class="nw">dentist-directory</span> and <span class="nw">drive-time</span> data, and is solved across 100 Monte Carlo draws of dentist capacity. Iowa lacks capacity (11–33% of visits unmet), while rural Arizona lacks access (42–47% unmet). I compared mobile and <span class="nw">school-based</span> clinics in a <span class="nw">cost-benefit</span> analysis and presented the recommendations to DentaQuest in May 2026.</p>
-          <ul class="tags"><li>Linear programming</li><li>Monte Carlo</li><li>Health access</li></ul>
-        </li>
-      </ol>
-      <h3 class="subhead reveal">Finance</h3>
-      <ol class="timeline">
-        <li class="reveal">
-          <span class="when">Jan – Mar 2024</span>
-          <h4><span class="nw">Digital Consulting Intern</span>&nbsp;· <span class="nw">Guotai Junan Securities</span></h4>
-          <p>In the fixed income department, I built a <span class="nw">Black-Scholes</span> option valuation calculator that unified valuation parameters across the trading desks and became a shared tool in the department, and set up a stock prediction framework with factor analysis and PCA. I also supported the bond trading desk with price inquiries, marking to market and daily trading reports, worked on credit research and bond valuation, and wrote weekly market reports covering rate bonds, credit bonds, interbank certificates of deposit and convertible bonds.</p>
-          <ul class="tags"><li>Fixed income</li><li>Option pricing</li><li>Factor analysis</li></ul>
-        </li>
-        <li class="reveal">
-          <span class="when">Jun – Aug 2023</span>
-          <h4><span class="nw">Management Consulting Intern</span>&nbsp;· PwC</h4>
-          <p>I worked on financial due diligence, <span class="nw">comparable-company</span> analysis and industry research reports for <span class="nw">financial-services</span> clients, and used Python to extract the data automatically, replacing manual table lookups.</p>
-          <ul class="tags"><li>Due diligence</li><li>Comparable-company analysis</li><li>Python</li></ul>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- Research and projects -->
-  <section class="section" id="research">
-    <div class="wrap">
-      <h2 class="reveal">Research and projects</h2>
-      <div class="cards">
-
-        <article class="card reveal">
-          <p class="kind">Project<span class="when-inline">Nov 2026 – present</span></p>
-          <h3>US Equity <span class="nw">Paper-Trading</span> System</h3>
-          <p class="meta">Independent project</p>
-          <p>I built a paper-trading system designed to avoid backtest bias: a <span class="nw">point-in-time</span> universe of 4,193 stocks that includes delisted ones, realistic costs, and LLM signals judged only on data after the model's knowledge cutoff. A comparison test shows why: in the years the LLM had already seen, its picks “earned” 169.5% against 48% for the S&amp;P 500; after the cutoff, they had no predictive edge (rank information coefficient −0.09). Parameters are screened with the deflated Sharpe ratio and the probability of backtest overfitting, and a new version replaces the current one only if it beats it in sample, on a <span class="nw">63-day</span> validation window and over the next 15 trading days.</p>
-          <ul class="tags"><li>Backtesting</li><li>Overfitting control</li><li>LLMs</li></ul>
-        </article>
-
-        <article class="card reveal">
-          <p class="kind">Research<span class="when-inline">Jan – Jun 2024</span></p>
-          <h3>Public Health Emergency&nbsp;Policy as an Evolutionary Game</h3>
-          <p class="meta">Advisor: Prof.&nbsp;Huagui&nbsp;Zhu, <span class="nw">Nanjing University</span><br>Funded by the National Natural Science Foundation of China</p>
-          <p>I developed a <span class="nw">two-population</span> evolutionary game between residents, who cooperate or not, and government agencies, which regulate strictly or loosely. I found the evolutionarily stable strategies from the replicator dynamics and the Jacobian, then simulated the system in Vensim with sensitivity analysis on incentives, penalties and starting conditions.</p>
-          <ul class="tags"><li>Evolutionary game theory</li><li>Stability analysis</li><li>System dynamics</li></ul>
-        </article>
-
-        <article class="card reveal">
-          <p class="kind">Research<span class="when-inline">Jun – Aug 2023</span></p>
-          <h3>Emergency and Healthcare Facility&nbsp;Location under Uncertainty</h3>
-          <p class="meta">Advisor: Prof.&nbsp;Wei&nbsp;Xu, <span class="nw">Nanjing University</span></p>
-          <p>I formulated a <span class="nw">two-stage</span> stochastic program that opens emergency and healthcare sites first, then allocates uncertain demand with a linear program in each scenario. Demand points came from clustering population GPS data. I solved it with Benders decomposition and compared its speed with the <span class="nw">L-shaped</span> method, the version of Benders for <span class="nw">two-stage</span> stochastic programs that solves each scenario's subproblem separately. Across the model's scenarios, the plan lowered estimated disaster-response cost by about $300 million.</p>
-          <ul class="tags"><li>Stochastic programming</li><li>Benders decomposition</li></ul>
-        </article>
-
-        <article class="card reveal">
-          <p class="kind">Research<span class="when-inline">2022 – 2023</span></p>
-          <h3>EV Charging Demand on Coupled Transportation and Power Networks</h3>
-          <p class="meta">Advisor: Prof.&nbsp;Wei&nbsp;Xu, <span class="nw">Nanjing University</span><br>National Undergraduate Innovation Program</p>
-          <p>I modeled how drivers choose a charging station with regret theory, instead of assuming they go to the nearest one, and simulated charging demand with Monte Carlo. In simulation, the plan built on this model had 10% lower peak load and 20% higher station utilization than the plan built on the <span class="nw">nearest-station</span> assumption.</p>
-          <ul class="tags"><li>Choice modeling</li><li>Monte Carlo</li></ul>
-        </article>
-
+    <article class="entry">
+      <div class="entry-head">
+        <h4><span class="org">TurboBe</span> <span class="dash">—</span> <span class="what">AI Engineering Intern</span></h4>
+        <span class="date">Jul 2026 – present</span>
       </div>
-    </div>
-  </section>
+      <p>I built an LLM agent that drafts and publishes posts and profile content on 10 platforms, including a daily LinkedIn update. A state machine controls each step, and nothing goes live without two human approvals: one for the draft, one before publishing. The agent checks topic history to avoid repeats, scores and revises each draft up to three times, and collects engagement data for a weekly performance review.</p>
+    </article>
 
-  <!-- Skills -->
-  <section class="section alt" id="skills">
-    <div class="wrap">
-      <h2 class="reveal">Skills</h2>
-      <dl class="skills">
-        <div class="skill-row reveal">
-          <dt>Programming</dt>
-          <dd><ul class="tags big"><li>Python</li><li>pandas</li><li>SQL</li><li>R</li><li>MATLAB</li></ul></dd>
-        </div>
-        <div class="skill-row reveal">
-          <dt>Machine learning, LLMs and statistics</dt>
-          <dd><ul class="tags big"><li>PyTorch</li><li>scikit-learn</li><li>Hugging Face Transformers</li><li>vLLM</li><li>Function calling</li><li>Hypothesis testing</li></ul></dd>
-        </div>
-        <div class="skill-row reveal">
-          <dt>Optimization and simulation</dt>
-          <dd><ul class="tags big"><li>Gurobi</li><li>Linear and stochastic programming</li><li>Benders decomposition</li><li>Monte Carlo simulation</li><li>Vensim</li></ul></dd>
-        </div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="section contact" id="contact">
-    <div class="wrap">
-      <h2 class="reveal">Contact</h2>
-      <p class="reveal">I'm based in Atlanta and happy to talk about research, LLM agents, or roles in AI and data science.</p>
-      <div class="cta reveal">
-        <button class="btn primary" type="button" data-copy="xzeng304@gatech.edu">Copy email</button>
+    <article class="entry">
+      <div class="entry-head">
+        <h4><span class="org">DentaQuest</span> <span class="dash">—</span> <span class="what">Data Science Intern</span></h4>
+        <span class="date">Jan – May 2026</span>
       </div>
-      <p class="email-text reveal"><a href="mailto:xzeng304@gatech.edu">xzeng304@gatech.edu</a></p>
-    </div>
+      <p>I developed a linear program that shows where children on Medicaid in Iowa and Arizona can't get dental care. It combines Medicaid claims, census, <span class="nw">dentist-directory</span> and <span class="nw">drive-time</span> data, and is solved across 100 Monte Carlo draws of dentist capacity. Iowa lacks capacity (11–33% of visits unmet), while rural Arizona lacks access (42–47% unmet). I compared mobile and <span class="nw">school-based</span> clinics in a <span class="nw">cost-benefit</span> analysis and presented the recommendations to DentaQuest in May&nbsp;2026.</p>
+    </article>
+
+    <h3 class="group">Finance</h3>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h4><span class="org">Guotai Junan Securities</span> <span class="dash">—</span> <span class="what">Digital Consulting Intern</span></h4>
+        <span class="date">Jan – Mar 2024</span>
+      </div>
+      <p>In the fixed income department, I built a <span class="nw">Black-Scholes</span> option valuation calculator that unified valuation parameters across the trading desks and became a shared tool in the department, and set up a stock prediction framework with factor analysis and PCA. I also supported the bond trading desk with price inquiries, marking to market and daily trading reports, worked on credit research and bond valuation, and wrote weekly market reports covering rate bonds, credit bonds, interbank certificates of deposit and convertible bonds.</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h4><span class="org">PwC</span> <span class="dash">—</span> <span class="what">Management Consulting Intern</span></h4>
+        <span class="date">Jun – Aug 2023</span>
+      </div>
+      <p>I worked on financial due diligence, <span class="nw">comparable-company</span> analysis and industry research reports for <span class="nw">financial-services</span> clients, and used Python to extract the data automatically, replacing manual table lookups.</p>
+    </article>
+  </section>
+
+  <section id="research">
+    <h2>Research and projects</h2>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>US Equity <span class="nw">Paper-Trading</span> System</h3>
+        <span class="date">Nov 2026 – present</span>
+      </div>
+      <p class="meta">Independent project</p>
+      <p>I built a paper-trading system designed to avoid backtest bias: a <span class="nw">point-in-time</span> universe of 4,193 stocks that includes delisted ones, realistic costs, and LLM signals judged only on data after the model's knowledge cutoff. A comparison test shows why: in the years the LLM had already seen, its picks “earned” 169.5% against 48% for the S&amp;P&nbsp;500; after the cutoff, they had no predictive edge (rank information coefficient −0.09). Parameters are screened with the deflated Sharpe ratio and the probability of backtest overfitting, and a new version replaces the current one only if it beats it in sample, on a <span class="nw">63-day</span> validation window and over the next 15 trading days.</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Public Health Emergency Policy as an Evolutionary Game</h3>
+        <span class="date">Jan – Jun 2024</span>
+      </div>
+      <p class="meta"><span class="clause">Advisor: Prof.&nbsp;Huagui&nbsp;Zhu, Nanjing University</span><span class="dot"> · </span><span class="clause">Funded by the National Natural Science Foundation&nbsp;of&nbsp;China</span></p>
+      <p>I developed a <span class="nw">two-population</span> evolutionary game between residents, who cooperate or not, and government agencies, which regulate strictly or loosely. I found the evolutionarily stable strategies from the replicator dynamics and the Jacobian, then simulated the system in Vensim with sensitivity analysis on incentives, penalties and starting conditions.</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Emergency and Healthcare Facility Location under Uncertainty</h3>
+        <span class="date">Jun – Aug 2023</span>
+      </div>
+      <p class="meta">Advisor: Prof.&nbsp;Wei&nbsp;Xu, Nanjing University</p>
+      <p>I formulated a <span class="nw">two-stage</span> stochastic program that opens emergency and healthcare sites first, then allocates uncertain demand with a linear program in each scenario. Demand points came from clustering population GPS data. I solved it with Benders decomposition and compared its speed with the <span class="nw">L-shaped</span> method, the version of Benders for <span class="nw">two-stage</span> stochastic programs that solves each scenario's subproblem separately. Across the model's scenarios, the plan lowered estimated <span class="nw">disaster-response</span> cost by about $300&nbsp;million.</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>EV Charging Demand on Coupled Transportation and Power Networks</h3>
+        <span class="date">2022 – 2023</span>
+      </div>
+      <p class="meta"><span class="clause">Advisor: Prof.&nbsp;Wei&nbsp;Xu, Nanjing University</span><span class="dot"> · </span><span class="clause">National Undergraduate Innovation Program</span></p>
+      <p>I modeled how drivers choose a charging station with regret theory, instead of assuming they go to the nearest one, and simulated charging demand with Monte Carlo. In simulation, the plan built on this model had 10% lower peak load and 20% higher station utilization than the plan built on the <span class="nw">nearest-station</span> assumption.</p>
+    </article>
   </section>
 
 </main>
 
 <footer class="footer">
-  <div class="wrap">© 2026 Xuanyi Zeng · Last updated December 2026</div>
+  <p>© 2026 Xuanyi Zeng · Last updated December 2026</p>
 </footer>
-
-<button class="to-top" id="toTop" type="button" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
-</button>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<script src="main.js"></script>
 </body>
 </html>
